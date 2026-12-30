@@ -1,4 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Aevora AI Solutions">
-  <rect width="64" height="64" rx="14" fill="#2E1050"/>
-  <path d="M32 10.5 50.5 52h-8.2l-3.4-8.4H25.1L21.7 52H13.5L32 10.5Zm0 16.2-4.6 11.2h9.2L32 26.7Z" fill="#F0D78C"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Aevora">
+  <defs>
+    <linearGradient id="aevoraFav" x1="18" y1="104" x2="112" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2F6BFF"/>
+      <stop offset="48%" stop-color="#6D4DFF"/>
+      <stop offset="100%" stop-color="#3D2BB8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="#FFFFFF"/>
+  <path d="M64 28.5 98.5 96.5H29.5L64 28.5Z" fill="none" stroke="url(#aevoraFav)" stroke-width="8.5" stroke-linejoin="round"/>
+  <path d="M46.5 74.5h35" fill="none" stroke="url(#aevoraFav)" stroke-width="8.5" stroke-linecap="round"/>
+  <circle cx="101.5" cy="78" r="5.2" fill="url(#aevoraFav)"/>
 </svg>
