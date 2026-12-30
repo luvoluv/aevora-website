@@ -94,6 +94,7 @@
       statusEl.hidden = false;
       statusEl.className = "form-status" + (kind ? " is-" + kind : "");
       statusEl.innerHTML = html;
+      statusEl.scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
     }
 
     function clearStatus() {
