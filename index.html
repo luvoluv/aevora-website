@@ -1,135 +1,494 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aevora AI Solutions | AI receptionists for Brisbane small businesses</title>
-<meta name="description" content="Aevora builds AI receptionists and automation for local small businesses in Brisbane. Try a free 30-day pilot.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#FDFBFF;color:#2A2035;font-family:'Inter',Arial,sans-serif;line-height:1.5}
-a{color:#5B2A91}
-a:hover{color:#3E1766}
-a:focus-visible{outline:3px solid #9B6BD1;outline-offset:3px}
-.pad{padding-left:clamp(20px,5vw,64px);padding-right:clamp(20px,5vw,64px)}
-h1,h2,h3{font-family:'Playfair Display',Georgia,serif;margin:0;color:#2E1050}
-.eyebrow{font-size:12px;letter-spacing:3px;font-weight:600;color:#5B2A91;text-transform:uppercase}
-.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:20px;padding-bottom:20px}
-.brand{font-size:13px;letter-spacing:3px;font-weight:600;color:#5B2A91}
-.btn{display:inline-block;padding:14px 26px;border-radius:4px;font-size:15px;font-weight:500;text-decoration:none;min-height:44px}
-.btn-solid{background:#5B2A91;color:#FFFFFF}
-.btn-solid:hover{background:#3E1766;color:#FFFFFF}
-.btn-line{border:1px solid #5B2A91;color:#5B2A91}
-.btn-line:hover{background:#F3ECFA}
-.btn-small{padding:12px 22px;font-size:14px}
-.hero{background:#E9DDF5;padding-top:clamp(48px,8vw,88px);padding-bottom:clamp(48px,8vw,88px);display:flex;flex-direction:column;gap:22px;align-items:flex-start}
-.hero h1{font-weight:600;font-size:clamp(34px,6vw,54px);line-height:1.15;max-width:760px}
-.hero p{margin:0;max-width:620px;font-size:clamp(16px,2.2vw,18px);line-height:1.6;color:#4A3A60}
-.row{display:flex;gap:14px;flex-wrap:wrap}
-section.block{padding-top:56px;padding-bottom:24px;display:flex;flex-direction:column;gap:28px}
-section.block h2{font-weight:500;font-size:clamp(26px,4vw,34px)}
-.cards{display:flex;gap:28px;flex-wrap:wrap}
-.card{flex:1 1 320px;background:#F3ECFA;padding:clamp(22px,4vw,32px);display:flex;flex-direction:column;gap:14px}
-.card h3{font-weight:500;font-size:24px;color:#5B2A91}
-.card p{margin:0;font-size:15px;line-height:1.6}
-.card ul{margin:0;padding:0;list-style:none;font-size:14px;line-height:1.9;color:#4A3A60}
-.steps{display:flex;gap:28px;flex-wrap:wrap}
-.step{flex:1 1 240px;border-top:2px solid #9B6BD1;padding-top:16px}
-.step .n{font-size:12px;letter-spacing:2px;font-weight:600;color:#5B2A91}
-.step .t{font-size:17px;font-weight:500;margin:6px 0}
-.step .d{font-size:14px;line-height:1.6;color:#4A3A60}
-.chips{display:flex;gap:14px;flex-wrap:wrap;padding:0;margin:0;list-style:none}
-.chips li{padding:12px 22px;background:#E9DDF5;color:#2E1050;font-size:15px}
-.cta{background:#2E1050;color:#FDFBFF;padding-top:clamp(40px,6vw,64px);padding-bottom:clamp(40px,6vw,64px);display:flex;flex-direction:column;gap:18px;align-items:flex-start}
-.cta h2{color:#FDFBFF;font-weight:500;font-size:clamp(26px,4vw,34px)}
-.cta p{margin:0;max-width:560px;font-size:16px;line-height:1.6;color:#D9C6F0}
-.cta .btn-light{background:#FDFBFF;color:#2E1050;font-weight:600}
-.cta .btn-light:hover{background:#E9DDF5;color:#2E1050}
-.cta .btn-ghost{border:1px solid #D9C6F0;color:#FDFBFF}
-.cta .btn-ghost:hover{background:#3E1766;color:#FFFFFF}
-.cta .mail{font-size:14px;color:#D9C6F0}
-footer{padding-top:24px;padding-bottom:24px;font-size:12px;color:#5A4375}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aevora AI Solutions | AI receptionists for Brisbane small businesses</title>
+  <meta name="description" content="Aevora builds AI receptionists that answer enquiries and take bookings 24/7 for Brisbane small businesses. Start with a free 30-day pilot, then pay monthly only if it works.">
+  <link rel="canonical" href="https://aevoraaisolution.com/">
+  <meta name="theme-color" content="#2E1050">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:site_name" content="Aevora AI Solutions">
+  <meta property="og:title" content="Aevora AI Solutions | AI receptionists for Brisbane small businesses">
+  <meta property="og:description" content="Answer enquiries and take bookings 24/7. Free 30-day pilot for Brisbane salons, cafés, real estate agents, coaches and consultants.">
+  <meta property="og:url" content="https://aevoraaisolution.com/">
+  <meta property="og:image" content="https://aevoraaisolution.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aevora AI Solutions — AI receptionists for Brisbane small businesses">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aevora AI Solutions | AI receptionists for Brisbane small businesses">
+  <meta name="twitter:description" content="Answer enquiries and take bookings 24/7. Free 30-day pilot, no lock-in.">
+  <meta name="twitter:image" content="https://aevoraaisolution.com/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Aevora AI Solutions",
+    "url": "https://aevoraaisolution.com/",
+    "email": "jackie@aevoraaisolution.com",
+    "description": "AI receptionists and automation for local small businesses in Brisbane.",
+    "areaServed": {
+      "@type": "City",
+      "name": "Brisbane"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Brisbane",
+      "addressRegion": "QLD",
+      "addressCountry": "AU"
+    },
+    "sameAs": ["https://www.instagram.com/aevoraaisolutions/"]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<header class="top pad">
-  <div class="brand">AEVORA AI SOLUTIONS</div>
-  <a class="btn btn-solid btn-small" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Book a free consultation</a>
-</header>
-
-<main>
-  <div class="hero pad">
-    <div class="eyebrow">Brisbane, Queensland</div>
-    <h1>AI receptionists and automation for local small businesses</h1>
-    <p>Aevora helps your business answer client questions, take bookings and follow up with enquiries around the clock, so you can focus on your clients.</p>
-    <div class="row">
-      <a class="btn btn-solid" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Start your free 30-day pilot</a>
-      <a class="btn btn-line" href="https://aevora-aaos-bot-production.up.railway.app" target="_blank" rel="noopener">Try the live demo</a>
-      <a class="btn btn-line" href="mailto:jackie@aevoraaisolution.com">Email us</a>
-    </div>
-  </div>
-
-  <section class="block pad">
-    <h2>What we do</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>AI Customer Support</h3>
-        <p>A virtual receptionist on your website that answers common questions instantly, at any hour.</p>
-        <ul>
-          <li>Website AI chatbots</li>
-          <li>FAQ automation</li>
-          <li>Live customer assistance</li>
-          <li>24/7 customer support</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Business Automation</h3>
-        <p>Behind-the-scenes systems that handle the repetitive tasks that take up your day.</p>
-        <ul>
-          <li>Appointment booking</li>
-          <li>Lead follow-up systems</li>
-          <li>Email automation</li>
-          <li>Administrative workflow automation</li>
-        </ul>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Aevora AI Solutions home">
+        <img class="brand-mark" src="favicon.svg" width="36" height="36" alt="">
+        <span class="brand-name">AEVORA AI SOLUTIONS</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#packages">Packages</a>
+        <a href="#pilot">Pilot</a>
+        <a href="#how">How it works</a>
+        <a href="#demo">Demo</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#faq">FAQ</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-gold" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Book</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span></span>
+        </button>
       </div>
     </div>
-  </section>
+    <nav class="mobile-nav wrap" id="mobile-nav" aria-label="Mobile">
+      <a href="#packages">Packages</a>
+      <a href="#pilot">Pilot</a>
+      <a href="#how">How it works</a>
+      <a href="#demo">Demo</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#faq">FAQ</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-  <section class="block pad">
-    <h2>How the free pilot works</h2>
-    <div class="steps">
-      <div class="step"><div class="n">STEP 1</div><div class="t">Setup and testing</div><div class="d">We build your assistant with your real services, prices, hours and policies, then test it.</div></div>
-      <div class="step"><div class="n">STEP 2</div><div class="t">Go live</div><div class="d">It runs on your website for the rest of the 30 days, with a weekly check-in and adjustments.</div></div>
-      <div class="step"><div class="n">STEP 3</div><div class="t">Review and decide</div><div class="d">We look at what it handled together, and you decide whether to keep it. No contract, no obligation.</div></div>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Brisbane, Queensland</p>
+          <div class="offer-pill">Free 30-day pilot · No contract · Pay monthly only if it works</div>
+          <h1>AI receptionists that answer enquiries and take bookings <span>24/7.</span></h1>
+          <p>Aevora helps Brisbane small businesses reply to customers at any hour, handle common questions, and keep bookings moving — so you can stay with the client in front of you.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Start your free 30-day pilot</a>
+            <a class="btn btn-line" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Book a free consultation</a>
+            <a class="btn btn-line" href="https://aevora-aaos-bot-production.up.railway.app" target="_blank" rel="noopener noreferrer">Try the live demo</a>
+          </div>
+          <p class="hero-note">Built for beauty salons, cafés, real estate agents, coaches and consultants. You deal directly with the person who builds and supports your system.</p>
+          <div class="badges" aria-label="What you can expect">
+            <div class="badge"><strong>24/7</strong><span>Enquiries answered after hours</span></div>
+            <div class="badge"><strong>30 days</strong><span>Free pilot with your real details</span></div>
+            <div class="badge"><strong>No lock-in</strong><span>Keep it only if it works for you</span></div>
+            <div class="badge"><strong>Local</strong><span>Brisbane business, direct support</span></div>
+          </div>
+        </div>
+
+        <aside class="chat-card" aria-label="Example conversation with an AI receptionist">
+          <div class="chat-top">
+            <div>
+              <strong>Aevora receptionist</strong>
+              <span>Example booking chat · online now</span>
+            </div>
+            <span class="live-dot" aria-hidden="true"></span>
+          </div>
+          <div class="chat-body">
+            <div class="msg them">Hi, do you have a colour appointment this Saturday?</div>
+            <div class="msg us">Yes — we have 10:30am and 2:00pm free. Which time suits you better?</div>
+            <div class="msg them">10:30 please. How much is a full colour?</div>
+            <div class="msg us">Full colour starts from $140. I can hold 10:30am on Saturday for you. Shall I book it?</div>
+            <div class="msg them">Yes, book it in.</div>
+            <div class="msg us">You’re booked for Saturday at 10:30am. I’ll send the confirmation details now.</div>
+          </div>
+          <div class="chat-foot">Illustration of a typical booking chat. Try the live demo to see a working receptionist.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section problem" id="problem">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">The everyday leak</p>
+          <h2>Missed messages become missed bookings.</h2>
+          <p class="lede">Most small businesses do not lose work because the service is poor. They lose it because nobody could reply in time.</p>
+        </div>
+        <div class="problem-grid">
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6.5 4.5h11A2.5 2.5 0 0 1 20 7v7a2.5 2.5 0 0 1-2.5 2.5H12l-4.5 3v-3H6.5A2.5 2.5 0 0 1 4 14V7a2.5 2.5 0 0 1 2.5-2.5Z" stroke="currentColor" stroke-width="1.7"/></svg>
+            </div>
+            <h3>After-hours enquiries</h3>
+            <p>Customers message at night, on weekends, or while you are with someone else. If the reply waits until morning, they often book elsewhere.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4.5l3 1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Slow replies</h3>
+            <p>A delayed answer on price, availability or location is enough for a ready-to-book customer to move on.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 7h14M5 12h10M5 17h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Admin that eats the day</h3>
+            <p>Repeating the same FAQs, chasing leads and confirming appointments pulls you away from paid work.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 4v16M7 9l5-5 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>A calmer front desk</h3>
+            <p>An AI receptionist can greet people, answer from your real information, and guide them to the next step while you keep working.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages" id="packages">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Launch packages · AUD</p>
+          <h2>Start free for 30 days. Then pay monthly only if it works.</h2>
+          <p class="lede">Every package can begin with the free pilot. After the pilot you choose a monthly plan. No lock-in.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package reveal">
+            <h3>Starter</h3>
+            <p class="price">$149<small>per month</small></p>
+            <p>Setup $0 for the first 3 clients, then $300.</p>
+            <ul>
+              <li>Website AI chat</li>
+              <li>FAQs answered from your information</li>
+              <li>Booking link for customers</li>
+              <li>1 revision a month</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Start with Starter</a>
+          </article>
+          <article class="package featured reveal">
+            <div class="ribbon">Best for bookings</div>
+            <h3>Growth</h3>
+            <p class="price">$249<small>per month + $500 setup</small></p>
+            <p>Everything in Starter, plus the follow-through that turns chats into kept appointments.</p>
+            <ul>
+              <li>Everything in Starter</li>
+              <li>Booking automation</li>
+              <li>Review request emails</li>
+            </ul>
+            <a class="btn btn-gold" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Start with Growth</a>
+          </article>
+          <article class="package reveal">
+            <h3>Custom</h3>
+            <p class="price">Quoted<small>scoped to your workflow</small></p>
+            <p>For businesses that need more than chat and bookings.</p>
+            <ul>
+              <li>Lead follow-up</li>
+              <li>CRM automation</li>
+              <li>Admin workflows</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Ask for a quote</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pilot" id="pilot">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">The free pilot</p>
+          <h2>Try it with your real business for 30 days.</h2>
+          <p class="lede">This is the offer, written plainly: we build it around your services, you see it working, then you decide. No contract. No obligation.</p>
+        </div>
+        <div class="pilot-grid">
+          <article class="pilot-item reveal">
+            <div class="pilot-num">01 · BUILD</div>
+            <h3>Your real details</h3>
+            <p>We set the assistant up with your services, prices, hours and policies — not a generic script.</p>
+          </article>
+          <article class="pilot-item reveal">
+            <div class="pilot-num">02 · GO LIVE</div>
+            <h3>Weekly check-ins</h3>
+            <p>It runs for your customers during the pilot, with a weekly check-in so we can tighten answers and booking steps.</p>
+          </article>
+          <article class="pilot-item reveal">
+            <div class="pilot-num">03 · DECIDE</div>
+            <h3>Review together</h3>
+            <p>At the end of 30 days we look at what it handled. Continue on a monthly plan only if it works. No lock-in.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Four steps from first chat to a working receptionist.</h2>
+        </div>
+        <div class="step-grid">
+          <article class="step reveal">
+            <div class="n">STEP 1</div>
+            <h3>Free consultation</h3>
+            <p>We talk through your enquiries, booking flow and the questions customers ask most.</p>
+          </article>
+          <article class="step reveal">
+            <div class="n">STEP 2</div>
+            <h3>We build and test</h3>
+            <p>Your assistant is trained on your services, prices, hours and policies, then tested before customers see it.</p>
+          </article>
+          <article class="step reveal">
+            <div class="n">STEP 3</div>
+            <h3>Go live</h3>
+            <p>It starts answering on your website. During the pilot we check in weekly and adjust.</p>
+          </article>
+          <article class="step reveal">
+            <div class="n">STEP 4</div>
+            <h3>Review and grow</h3>
+            <p>We review what it handled. If you keep it, you move onto Starter, Growth or a Custom setup.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section demo" id="demo">
+      <div class="wrap demo-panel reveal">
+        <div>
+          <p class="eyebrow">Live demo</p>
+          <h2>See a receptionist in action before you book a call.</h2>
+          <p class="lede">The demo is a sample salon site with an AI receptionist. Ask about services, prices or a booking, the same way a customer would.</p>
+          <div class="hero-actions" style="margin-top:18px">
+            <a class="btn btn-gold" href="https://aevora-aaos-bot-production.up.railway.app" target="_blank" rel="noopener noreferrer">Try the live demo</a>
+            <a class="btn btn-line" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Book a free consultation</a>
+          </div>
+        </div>
+        <div class="demo-window" aria-hidden="true">
+          <div class="demo-bar"><i></i><i></i><i></i></div>
+          <div class="demo-body">
+            <p class="eyebrow">Sample salon demo</p>
+            <h3>Hair that feels like you.</h3>
+            <p>Cuts, colour and beauty treatments. The receptionist stays online after hours and can answer from the salon’s own information.</p>
+            <ul class="check-list">
+              <li>Ask about services and prices</li>
+              <li>Check opening hours</li>
+              <li>Start a booking conversation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section who" id="who">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Who we work with</p>
+          <h2>Built for local businesses that live on enquiries.</h2>
+        </div>
+        <div class="who-grid">
+          <article class="who-card reveal">
+            <div class="tag">Beauty salons</div>
+            <h3>Keep the chair booked</h3>
+            <p>A customer asks about balayage at 9pm. The assistant shares starting prices, offers available times, and points them to book instead of leaving the message until morning.</p>
+          </article>
+          <article class="who-card reveal">
+            <div class="tag">Cafés</div>
+            <h3>Answer the repeat questions</h3>
+            <p>Opening hours, dietary options, cake orders and function enquiries get a clear reply, even when the floor is full.</p>
+          </article>
+          <article class="who-card reveal">
+            <div class="tag">Real estate agents</div>
+            <h3>Catch inspection interest</h3>
+            <p>A buyer asks if a listing is still available and when they can inspect. The assistant replies with the details you provide and captures their contact for follow-up.</p>
+          </article>
+          <article class="who-card reveal">
+            <div class="tag">Coaches and consultants</div>
+            <h3>Qualify and book the call</h3>
+            <p>A prospect asks what you help with and how sessions work. The assistant explains your offer and guides them to book a consultation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calc" id="calculator">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Missed enquiry calculator</p>
+          <h2>What could unanswered enquiries be costing you?</h2>
+          <p class="lede">Enter your own numbers. The result is an estimate based only on those inputs — not a promise of income.</p>
+        </div>
+        <div class="calc-grid reveal">
+          <form class="calc-form" action="#calculator">
+            <div class="field">
+              <label for="missed">Enquiries missed per week</label>
+              <input id="missed" name="missed" type="number" min="0" step="1" value="8" inputmode="numeric">
+              <small>Calls, website chats or messages you could not answer in time.</small>
+            </div>
+            <div class="field">
+              <label for="value">Average booking value (AUD)</label>
+              <input id="value" name="value" type="number" min="0" step="1" value="90" inputmode="decimal">
+              <small>What a typical booked customer is worth to you.</small>
+            </div>
+            <div class="field">
+              <label for="rate">Percent that would book (%)</label>
+              <input id="rate" name="rate" type="number" min="0" max="100" step="1" value="40" inputmode="numeric">
+              <small>Your estimate of how many of those missed enquiries would have booked.</small>
+            </div>
+          </form>
+          <div class="calc-result" aria-live="polite">
+            <div class="label">Estimated monthly revenue recovered</div>
+            <strong id="recovered">A$0</strong>
+            <p id="formula"></p>
+            <p>This figure uses a 4.33-week month and only the numbers you enter. Actual results depend on your prices, demand and how many missed enquiries would truly have booked.</p>
+          </div>
+        </div>
+        <p class="disclaimer">Example starting numbers are filled in so you can see how the calculator works. Change them to match your business.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Straight answers before you start a pilot.</h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">Does it sound robotic?<span aria-hidden="true">+</span></button>
+            <div class="answer">It is written around your services, prices, hours and the way you already speak to customers. It will not replace your voice in the room, but it can sound clear, polite and specific. The live demo is the fastest way to judge the tone for yourself.</div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">What if it doesn’t know an answer?<span aria-hidden="true">+</span></button>
+            <div class="answer">It should not invent a price, policy or appointment. If a question sits outside what we have set up, it can say so, collect the customer’s details, and pass the enquiry to you.</div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">Does it work with my booking system?<span aria-hidden="true">+</span></button>
+            <div class="answer">Starter can send customers to the booking link you already use. Growth adds booking automation. The exact setup depends on the tools you have now, so we confirm that in the free consultation before anything is built.</div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">How long does setup take?<span aria-hidden="true">+</span></button>
+            <div class="answer">It depends on how many services, prices and booking steps we need to cover. We agree a timeline in the consultation, then build and test before the assistant goes live for the pilot.</div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">What happens after the 30-day pilot?<span aria-hidden="true">+</span></button>
+            <div class="answer">We review what the assistant handled. If it is useful, you continue on Starter at $149 a month, Growth at $249 a month, or a Custom quote. If it is not the right fit, you walk away. No lock-in.</div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">Do I need tech skills?<span aria-hidden="true">+</span></button>
+            <div class="answer">No. Aevora builds and supports the system. You share your services, prices, hours and policies, then we handle the setup and the weekly pilot check-ins.</div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">How is customer data handled?<span aria-hidden="true">+</span></button>
+            <div class="answer">The assistant only needs the business information and enquiry details required to answer and book. We talk through what customer information will be collected, where it goes, and what you want handed to you, before the pilot starts.</div>
+          </article>
+          <article class="faq-item reveal">
+            <button type="button" aria-expanded="false">What does it cost after the pilot?<span aria-hidden="true">+</span></button>
+            <div class="answer">Starter is $149 a month, with setup at $0 for the first 3 clients and $300 after that. Growth is $249 a month plus $500 setup. Custom work is quoted. The pilot itself is free for 30 days.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About Aevora</p>
+          <h2>A Brisbane business, and a direct line to the person doing the work.</h2>
+          <p class="lede" style="margin-top:14px">Aevora AI Solutions builds AI receptionists and simple automation for local small businesses. If you get in touch, you deal with Jackie — the person who builds and supports your system.</p>
+        </div>
+        <div class="about-card reveal">
+          <h3>What working together looks like</h3>
+          <ul class="about-points">
+            <li>Based in Brisbane, Queensland, working with local small businesses.</li>
+            <li>You speak directly with the person who sets up and supports your assistant.</li>
+            <li>The free pilot uses your real services, prices, hours and policies.</li>
+            <li>Try the live demo, then decide from a real conversation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <p class="eyebrow" style="color:var(--gold)">Start here</p>
+          <h2>Book a free consultation, or send a short note.</h2>
+          <p class="lede" style="margin:14px 0 20px">Tell us what kind of business you run and where enquiries currently slip through. We will talk through whether a 30-day pilot is a sensible next step.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Book a free consultation</a>
+            <a class="btn btn-line" href="https://aevora-aaos-bot-production.up.railway.app" target="_blank" rel="noopener noreferrer">Try the live demo</a>
+          </div>
+        </div>
+        <form class="lead-form reveal" id="lead-form">
+          <h3>Email Jackie</h3>
+          <p>This form opens your email app with the details filled in.</p>
+          <div class="field">
+            <label for="lead-name">Your name</label>
+            <input id="lead-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="lead-business">Business type</label>
+            <input id="lead-business" name="business" type="text" placeholder="Salon, café, agency, coaching…" required>
+          </div>
+          <div class="field">
+            <label for="lead-email">Email</label>
+            <input id="lead-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="lead-message">What should the receptionist help with?</label>
+            <input id="lead-message" name="message" type="text" required>
+          </div>
+          <button class="btn btn-solid" type="submit">Send enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Aevora AI Solutions</h2>
+        <p>AI receptionists and automation for Brisbane small businesses. Free 30-day pilot, then pay monthly only if it works.</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Contact</h2>
+        <a href="mailto:jackie@aevoraaisolution.com">jackie@aevoraaisolution.com</a>
+        <span>Brisbane, QLD</span>
+        <a href="https://www.instagram.com/aevoraaisolutions/" target="_blank" rel="noopener noreferrer">Instagram @aevoraaisolutions</a>
+      </div>
+      <div class="footer-links">
+        <h2>Next step</h2>
+        <a href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Book a consultation</a>
+        <a href="https://aevora-aaos-bot-production.up.railway.app" target="_blank" rel="noopener noreferrer">Try the live demo</a>
+        <a href="#packages">See packages</a>
+        <a href="#calculator">Missed enquiry calculator</a>
+      </div>
     </div>
-  </section>
+    <div class="wrap copy">© <span id="year">2026</span> Aevora AI Solutions · Brisbane, QLD</div>
+  </footer>
 
-  <section class="block pad" style="padding-bottom:72px">
-    <h2>Who we work with</h2>
-    <ul class="chips">
-      <li>Beauty salons</li>
-      <li>Cafés</li>
-      <li>Real estate agents</li>
-      <li>Coaches and consultants</li>
-    </ul>
-  </section>
-
-  <div class="cta pad">
-    <h2>Ready to try it, free?</h2>
-    <p>Book a short chat and we will talk through what your business needs. Aevora is a Brisbane-based business, so you deal directly with the person who builds and supports your system.</p>
-    <div class="row">
-      <a class="btn btn-light" href="https://calendly.com/jackie-aevoraaisolution/free-consultation">Book a free consultation</a>
-      <a class="btn btn-ghost" href="https://aevora-aaos-bot-production.up.railway.app" target="_blank" rel="noopener">Try the live demo</a>
-    </div>
-    <a class="mail" href="mailto:jackie@aevoraaisolution.com">jackie@aevoraaisolution.com</a>
-  </div>
-</main>
-
-<footer class="pad">© Aevora AI Solutions · Brisbane, QLD</footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
