@@ -159,6 +159,12 @@ p {
   transform: translateY(-1px);
 }
 
+.btn:disabled {
+  opacity: 0.72;
+  cursor: wait;
+  transform: none;
+}
+
 .btn-accent {
   background: var(--gradient);
   color: #fff;
@@ -1001,6 +1007,7 @@ p {
 }
 
 .lead-form {
+  position: relative;
   background: var(--paper);
   color: var(--text);
   border-radius: 22px;
@@ -1015,6 +1022,61 @@ p {
 
 .lead-form .btn {
   width: 100%;
+}
+
+.lead-form .optional {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-status {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.form-status.is-pending {
+  color: var(--muted);
+}
+
+.form-status.is-success {
+  color: #1b6b3a;
+  font-weight: 600;
+}
+
+.form-status.is-error {
+  color: #9b2335;
+}
+
+.form-status a {
+  color: var(--indigo);
+  font-weight: 600;
+}
+
+.not-found {
+  min-height: calc(100vh - var(--header) - 220px);
+  display: grid;
+  align-items: center;
+  padding: 72px 0;
+}
+
+.not-found .wrap {
+  display: grid;
+  gap: 16px;
+  max-width: 40rem;
+}
+
+.not-found p {
+  color: var(--muted);
+  font-size: 1.05rem;
 }
 
 .site-footer {
