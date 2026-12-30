@@ -2,9 +2,9 @@
   --navy: #12203a;
   --navy-deep: #0c162b;
   --ink: #12203a;
-  --blue: #2f6bff;
-  --purple: #6d4dff;
-  --indigo: #3d2bb8;
+  --blue: #4a6cf0;
+  --purple: #8b3fe0;
+  --indigo: #7a2fd0;
   --cream: #f6f0e6;
   --cream-deep: #efe6d8;
   --paper: #fffdf8;
@@ -12,7 +12,7 @@
   --muted: #3d4a63;
   --line: rgba(18, 32, 58, 0.12);
   --shadow: 0 18px 50px rgba(18, 32, 58, 0.1);
-  --gradient: linear-gradient(135deg, #2f6bff 0%, #6d4dff 52%, #3d2bb8 100%);
+  --gradient: linear-gradient(135deg, #3d8eef 0%, #4a6cf0 42%, #7a2fd0 100%);
   --radius: 18px;
   --header: 80px;
   --max: 1120px;
@@ -228,7 +228,7 @@ p {
 
 .brand-logo {
   display: block;
-  width: min(210px, 52vw);
+  width: min(228px, 58vw);
   height: auto;
 }
 
@@ -319,8 +319,8 @@ p {
 
 .hero {
   background:
-    radial-gradient(circle at 88% 12%, rgba(47, 107, 255, 0.12), transparent 28%),
-    radial-gradient(circle at 8% 88%, rgba(109, 77, 255, 0.1), transparent 30%),
+    radial-gradient(circle at 88% 12%, rgba(47, 208, 245, 0.12), transparent 28%),
+    radial-gradient(circle at 8% 88%, rgba(122, 47, 208, 0.1), transparent 30%),
     var(--cream);
   color: var(--navy);
   padding: 48px 0 64px;
@@ -359,7 +359,7 @@ p {
   padding: 8px 12px;
   border-radius: 999px;
   background: var(--paper);
-  border: 1px solid rgba(47, 107, 255, 0.22);
+  border: 1px solid rgba(74, 108, 240, 0.22);
   color: var(--navy);
   font-size: 0.86rem;
   font-weight: 600;
@@ -718,7 +718,7 @@ p {
 
 .demo {
   background:
-    radial-gradient(circle at 90% 10%, rgba(47, 107, 255, 0.18), transparent 26%),
+    radial-gradient(circle at 90% 10%, rgba(74, 108, 240, 0.18), transparent 26%),
     linear-gradient(160deg, #12203a, #0c162b);
   color: #fff;
 }
@@ -1025,7 +1025,7 @@ p {
 
 .footer-brand {
   display: block;
-  width: min(220px, 70vw);
+  width: min(236px, 72vw);
   height: auto;
   margin-bottom: 12px;
 }
@@ -1078,7 +1078,7 @@ p {
   }
 
   .brand-logo {
-    width: 230px;
+    width: 248px;
   }
 
   .hero-actions .btn {
