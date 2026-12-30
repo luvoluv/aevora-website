@@ -83,17 +83,121 @@
 
   var form = document.getElementById("lead-form");
   if (form) {
+    var submitBtn = document.getElementById("lead-submit");
+    var statusEl = document.getElementById("form-status");
+    var webhookUrl = "https://hook.eu1.make.com/qgehoil8huqszrwnawtssxgih1461kz5";
+    var fallbackMailto = "mailto:jackie@aevoraaisolution.com";
+    var defaultSubmitLabel = submitBtn ? submitBtn.textContent : "Send enquiry";
+
+    function setStatus(kind, html) {
+      if (!statusEl) return;
+      statusEl.hidden = false;
+      statusEl.className = "form-status" + (kind ? " is-" + kind : "");
+      statusEl.innerHTML = html;
+      statusEl.scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
+    }
+
+    function clearStatus() {
+      if (!statusEl) return;
+      statusEl.hidden = true;
+      statusEl.className = "form-status";
+      statusEl.textContent = "";
+    }
+
+    function fieldValue(id) {
+      var el = document.getElementById(id);
+      return el ? el.value.trim() : "";
+    }
+
+    function isValidEmail(value) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+    }
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      var name = document.getElementById("lead-name").value.trim();
-      var business = document.getElementById("lead-business").value.trim();
-      var email = document.getElementById("lead-email").value.trim();
-      var message = document.getElementById("lead-message").value.trim();
-      var subject = encodeURIComponent("Aevora enquiry from " + (name || "a Brisbane business"));
-      var body = encodeURIComponent(
-        "Name: " + name + "\nBusiness: " + business + "\nEmail: " + email + "\n\n" + message
-      );
-      window.location.href = "mailto:jackie@aevoraaisolution.com?subject=" + subject + "&body=" + body;
+      clearStatus();
+
+      var honeypot = fieldValue("lead-company-url");
+      if (honeypot) {
+        return;
+      }
+
+      var name = fieldValue("lead-name");
+      var business = fieldValue("lead-business");
+      var email = fieldValue("lead-email");
+      var phone = fieldValue("lead-phone");
+      var message = fieldValue("lead-message");
+
+      if (!name || !business || !email || !message) {
+        setStatus("error", "Please fill in your name, business type, email and message.");
+        var firstMissing = !name
+          ? document.getElementById("lead-name")
+          : !business
+            ? document.getElementById("lead-business")
+            : !email
+              ? document.getElementById("lead-email")
+              : document.getElementById("lead-message");
+        if (firstMissing) firstMissing.focus();
+        return;
+      }
+
+      if (!isValidEmail(email)) {
+        setStatus("error", "Please enter a valid email address.");
+        var emailField = document.getElementById("lead-email");
+        if (emailField) emailField.focus();
+        return;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending…";
+      }
+      setStatus("pending", "Sending your enquiry…");
+
+      var payload = {
+        name: name,
+        email: email,
+        phone: phone,
+        business: business,
+        message: message,
+        source_page: location.href,
+        submitted_at: new Date().toISOString()
+      };
+
+      fetch(webhookUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error("Request failed");
+          }
+          return response.json().catch(function () {
+            return {};
+          });
+        })
+        .then(function (data) {
+          if (data && data.ok === false) {
+            throw new Error("Webhook rejected");
+          }
+          form.reset();
+          setStatus("success", "Thanks — Jackie will get back to you soon.");
+        })
+        .catch(function () {
+          setStatus(
+            "error",
+            'Sorry, we could not send your enquiry. Please try again, or email <a href="' +
+              fallbackMailto +
+              '">jackie@aevoraaisolution.com</a>.'
+          );
+        })
+        .then(function () {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = defaultSubmitLabel;
+          }
+        });
     });
   }
 
