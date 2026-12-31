@@ -508,6 +508,68 @@ p {
   background: var(--paper);
 }
 
+.services {
+  background: var(--cream);
+}
+
+.service-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.services .card {
+  background: var(--paper);
+}
+
+.services .card ul {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.services .card li {
+  position: relative;
+  padding-left: 26px;
+  color: var(--muted);
+}
+
+.services .card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.4em;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%233D2BB8' d='M6.4 11.2 3.2 8l1.1-1.1 2.1 2.1 5.3-5.3L12.8 4.8z'/%3E%3C/svg%3E") center / 12px no-repeat;
+}
+
+.phone-card {
+  margin-top: 16px;
+  background: var(--navy);
+  color: #fff;
+  border-radius: 22px;
+  padding: 24px;
+  display: grid;
+  gap: 12px;
+}
+
+.phone-card h3 {
+  color: #fff;
+}
+
+.phone-card p {
+  color: #d7deee;
+  max-width: 46rem;
+}
+
+.phone-note {
+  font-weight: 600;
+  color: #fff !important;
+}
+
 .problem-grid,
 .who-grid,
 .package-grid,
@@ -1181,7 +1243,8 @@ p {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .package-grid {
+  .package-grid,
+  .service-grid {
     grid-template-columns: repeat(3, 1fr);
     align-items: stretch;
   }
